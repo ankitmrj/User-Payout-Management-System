@@ -1,0 +1,11 @@
+{
+  "name": "user-payout-management-system",
+  "version": "1.0.0",
+  "description": "Low-level design and working JavaScript implementation for user payout management.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "node src/demo.js"
+  }
+}
